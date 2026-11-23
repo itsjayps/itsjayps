@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Jeremiah Platino — Shopify Developer & CRO Specialist" width="100%">
+</picture>
+
 # Hi, I'm Jeremiah Platino
 
 **Shopify Developer & CRO Specialist, based in Laguna, Philippines.**
