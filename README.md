@@ -3,7 +3,7 @@
   <img src="assets/banner-light.png" alt="Jeremiah Platino — Shopify Developer & CRO Specialist" width="100%">
 </picture>
 
-# Hi, I'm Jeremiah Platino
+## About
 
 **Shopify Developer & CRO Specialist, based in Laguna, Philippines.**
 
@@ -51,13 +51,18 @@ My goal is simple: help brands get more value from their existing traffic throug
 
 ## Build & optimize
 
-**Build:** Shopify · Liquid · HTML · CSS · JavaScript · Shopify CLI · Git
+**Build**
 
-**CRO:** Google Analytics 4 · Hotjar · Intelligems · PageSpeed Insights
+<img src="https://img.shields.io/badge/Shopify-131313?style=for-the-badge&logo=shopify&logoColor=a970ff" alt="Shopify"> <img src="https://img.shields.io/badge/Liquid-131313?style=for-the-badge" alt="Liquid"> <img src="https://img.shields.io/badge/HTML-131313?style=for-the-badge&logo=html5&logoColor=a970ff" alt="HTML"> <img src="https://img.shields.io/badge/CSS-131313?style=for-the-badge&logo=css&logoColor=a970ff" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-131313?style=for-the-badge&logo=javascript&logoColor=a970ff" alt="JavaScript"> <img src="https://img.shields.io/badge/Shopify%20CLI-131313?style=for-the-badge&logo=shopify&logoColor=a970ff" alt="Shopify CLI"> <img src="https://img.shields.io/badge/Git-131313?style=for-the-badge&logo=git&logoColor=a970ff" alt="Git">
+
+**CRO**
+
+<img src="https://img.shields.io/badge/Google%20Analytics%204-131313?style=for-the-badge&logo=googleanalytics&logoColor=a970ff" alt="Google Analytics 4"> <img src="https://img.shields.io/badge/Hotjar-131313?style=for-the-badge&logo=hotjar&logoColor=a970ff" alt="Hotjar"> <img src="https://img.shields.io/badge/Intelligems-131313?style=for-the-badge" alt="Intelligems"> <img src="https://img.shields.io/badge/PageSpeed%20Insights-131313?style=for-the-badge&logo=pagespeedinsights&logoColor=a970ff" alt="PageSpeed Insights">
 
 ## Work with me
 
 I'm open to Shopify development and CRO work, both projects and ongoing store support. Based in Laguna, Philippines (GMT+8); I schedule calls around European and US working hours.
 
-- Email: [platinojd@icloud.com](mailto:platinojd@icloud.com)
-- Portfolio: [itsjayps.github.io](https://itsjayps.github.io)
+<a href="mailto:platinojd@icloud.com"><img src="https://img.shields.io/badge/Email%20me-131313?style=for-the-badge&logo=gmail&logoColor=a970ff" alt="Email me"></a> <a href="https://wa.me/639609418175"><img src="https://img.shields.io/badge/WhatsApp-131313?style=for-the-badge&logo=whatsapp&logoColor=a970ff" alt="WhatsApp"></a> <a href="https://itsjayps.github.io"><img src="https://img.shields.io/badge/Portfolio-131313?style=for-the-badge&logo=githubpages&logoColor=a970ff" alt="Portfolio"></a>
+
+<sub>platinojd@icloud.com</sub>
