@@ -9,7 +9,7 @@
 
 I'm a CRO-focused Shopify Developer helping DTC and single-product brands across Europe and the US turn more of their existing traffic into customers.
 
-With 2+ years of experience building and optimizing Shopify storefronts, I combine conversion rate optimization, UX strategy, and custom Shopify development to create shopping experiences that don't just look premium — they're built to convert.
+With 5+ years of experience building and optimizing Shopify storefronts, I combine conversion rate optimization, UX strategy, and custom Shopify development to create shopping experiences that don't just look premium — they're built to convert.
 
 I take a funnel-first approach, identifying friction across landing pages, product pages, cart, and checkout, then turning those insights into actionable improvements that reduce drop-offs, improve the customer journey, and drive more revenue.
 
@@ -21,7 +21,7 @@ My goal is simple: help brands get more value from their existing traffic throug
 
 | Experience | Clients | Focus |
 |---|---|---|
-| 2+ years on Shopify | Europe and the US | CRO + custom Shopify builds |
+| 5+ years on Shopify | Europe and the US | CRO + custom Shopify builds |
 
 ## What I do
 
